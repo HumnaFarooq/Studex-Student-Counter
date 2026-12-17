@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Lavender & White Light Theme Color Palette -->
+    <color name="lavender_primary">#7E57C2</color>
+    <color name="lavender_primary_dark">#512DA8</color>
+    <color name="lavender_primary_container">#F0E6FF</color>
+    <color name="lavender_on_primary_container">#2B0054</color>
+
+    <color name="lavender_secondary">#9575CD</color>
+    <color name="lavender_accent">#B388FF</color>
+
+    <color name="lavender_background">#F9F6FC</color>
+    <color name="lavender_surface">#FFFFFF</color>
+    <color name="lavender_surface_variant">#F3EBF9</color>
+    <color name="lavender_card_stroke">#E2D7EE</color>
+
+    <color name="text_primary">#1C1B1F</color>
+    <color name="text_secondary">#5C5765</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="error_color">#B00020</color>
+    <color name="success_color">#2E7D32</color>
+</resources>

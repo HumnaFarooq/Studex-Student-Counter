@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Studex</string>
+    <string name="app_subtitle">Student Record System</string>
+    <string name="add_student_title">Add New Student</string>
+    <string name="add_student_subtitle">Enter student details below to generate an automatic sequential ID (e.g. Student-01, Student-02)</string>
+    <string name="label_student_name">Student Name</string>
+    <string name="hint_student_name">e.g. Alex Morgan</string>
+    <string name="label_student_section">Section / Class</string>
+    <string name="hint_student_section">e.g. BSCS-3A</string>
+    <string name="btn_save_student">Save Student</string>
+    <string name="btn_view_students">View All Students</string>
+    <string name="view_students_title">Student Directory</string>
+    <string name="error_name_required">Please enter student name</string>
+    <string name="error_section_required">Please enter section</string>
+    <string name="saving_student">Saving student record...</string>
+    <string name="success_student_saved">Student saved successfully with ID: %1$s</string>
+    <string name="error_save_failed">Failed to save student: %1$s</string>
+    <string name="empty_students_title">No Student Records Yet</string>
+    <string name="empty_students_subtitle">Saved student records from Firestore will appear here.</string>
+    <string name="loading_students">Loading student directory...</string>
+    <string name="label_created_at">Registered: %1$s</string>
+</resources>
